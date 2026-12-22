@@ -14,6 +14,28 @@ research mode: a persistent project workspace where the agent can explore a
 problem across many turns and sessions while keeping a traceable research
 record.
 
+## Changes from upstream Moonshine
+
+This version extends Moonshine's research workflow for nonsmooth VLSI global
+placement. [Upstream DeepMathLLM/Moonshine](https://github.com/DeepMathLLM/Moonshine)
+
+- The `nonsmooth-gp-researcher` agent comes with a project goal and an acceptance
+  task. The extension installer adds them to a Moonshine runtime home along
+  with the agent profile and tool definitions. [Extension setup](moonshine_gp_extension/README.md)
+- `tools/registry.py` registers five native tools from `tools/gp_tools.py`.
+  `gp_status` summarizes project state, `gp_execute` runs short experiments and
+  records script snapshots, declared parameters, and outputs, and `gp_audit`
+  checks recorded artifacts against declared conditions. `gp_record_claim`
+  links numerical claims to audited runs, and `gp_stage_report` writes a report
+  from the recorded evidence.
+- The placement problem, stage tasks, and experiment scripts document the
+  research workflow. [Problem statement](gp_problem.md) · [Stage 1 report](Moonshine_GP_Stage1_Report.md)
+
+The recorded offline integration check loaded the agent, exercised all five
+tools, and passed three numerical checks. Comparative agent performance and
+placement benchmark performance require separate evaluation.
+[Integration result](moonshine_gp_extension/integration_result.json) · [Evaluation plan](moonshine_gp_extension/EVALUATION.md)
+
 ## Highlights
 
 - Conjecture generation from mathematical structure and classical problems.
@@ -78,6 +100,7 @@ record.
 
 ## Contents
 
+- [Changes from upstream Moonshine](#changes-from-upstream-moonshine)
 - [Latest Updates](#latest-updates)
 - [Requirements](#requirements)
 - [From Install to First Run](#from-install-to-first-run)
