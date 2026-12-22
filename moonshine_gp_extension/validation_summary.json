@@ -1,0 +1,10 @@
+{
+  "unit_tests": 17,
+  "unit_test_status": "PASS",
+  "integration_returncode": 0,
+  "environment": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "linux",
+  "upstream_inspected_commit": "bb0e4aa025fdcc5297fff1025ab4876f120ed615",
+  "windows_installation": "not_run",
+  "live_model_research_evaluation": "not_run"
+}

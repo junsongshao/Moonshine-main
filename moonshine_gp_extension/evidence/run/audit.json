@@ -1,0 +1,35 @@
+{
+  "run_id": "run-aeb65d2b06c848ef",
+  "audited_at": "2026-11-25T05:55:09.324497+00:00",
+  "artifact_audit_passed": true,
+  "numerical_checks_passed": true,
+  "checks": [
+    {
+      "file": "reports/gp_extension_acceptance.json",
+      "pointer": "/passed",
+      "op": "eq",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "file": "reports/gp_extension_acceptance.json",
+      "pointer": "/sample_count",
+      "op": "eq",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "file": "reports/gp_extension_acceptance.json",
+      "pointer": "/max_abs_error",
+      "op": "le",
+      "expected": 1e-12,
+      "actual": 0.0,
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "notice": "Checks concern these saved outputs only, not a mathematical proof or benchmark claim."
+}

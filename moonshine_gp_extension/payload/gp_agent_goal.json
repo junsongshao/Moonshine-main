@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "research_goal": "使用原始非光滑 HPWL 与物理密度或重叠模型，研究 VLSI 全局布局方法。",
+  "near_term_goal": "由改造后的 Moonshine 自主衔接研究规划、短实验、证据审计和阶段汇报。",
+  "report_focus": "说明 agent 如何改进，以及改造后实际完成了什么；区分人工指导与自主执行。",
+  "final_benchmark_status": "未验收，保留为后续目标",
+  "next_actions": [
+    "首先用 gp_extension_acceptance.py 验证五个新工具的执行闭环",
+    "审阅已有密度平坦区证据，避免将旧模型总结当作已验证普遍结论",
+    "针对完整目标设计并执行一个小实验，再汇报明确适用范围"
+  ]
+}

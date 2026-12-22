@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "agent_loaded": "nonsmooth-gp-researcher",
+  "native_tools": [
+    "gp_audit",
+    "gp_execute",
+    "gp_record_claim",
+    "gp_stage_report",
+    "gp_status"
+  ],
+  "tool_dispatch_calls": 5,
+  "model_api_calls": 0,
+  "run_id": "run-aeb65d2b06c848ef",
+  "script_returncode": 0,
+  "checks_passed": 3,
+  "report": {
+    "status": "written_and_read_back",
+    "path": "reports/gp_agent/stages/stage-c82824c11a754177.md",
+    "size_bytes": 1508,
+    "sha256": "10fb527276f5a653035fff51c9b6e45672184a8af14b5275feb5680df0d39ce3",
+    "run_count": 1,
+    "claim_count": 1,
+    "all_numerical_checks_passed": true
+  },
+  "project_root": "/workspace/scratch/51ba87a1e0f8/gp_integration_fixture/moonshine/moonshine-home/projects/gp-extension-selftest"
+}

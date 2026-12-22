@@ -1,0 +1,14 @@
+[
+  {
+    "claim_id": "claim-e9b3e46e32b54a0b",
+    "created_at": "2026-11-25T05:55:09.323156+00:00",
+    "claim": "专用工具闭环成功执行并核对三个密度样本",
+    "scope": "离线工具验收，不证明研究创新、API自主性或工业性能",
+    "kind": "numerically_checked",
+    "run_ids": [
+      "run-aeb65d2b06c848ef"
+    ],
+    "derivation": "",
+    "supersedes": []
+  }
+]
